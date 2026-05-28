@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Christian M. Chernin</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Georgia, serif;
+      font-size: 16px;
+      line-height: 1.7;
+      color: #1a1a1a;
+      background: #fafaf8;
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 4rem 2rem 6rem;
+    }
+
+    /* Nav */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 5rem;
+      font-size: 14px;
+    }
+    nav .name { font-weight: bold; letter-spacing: 0.01em; }
+    nav ul { list-style: none; display: flex; gap: 1.5rem; }
+    nav a { color: #666; text-decoration: none; }
+    nav a:hover { color: #1a1a1a; }
+
+    /* Sections */
+    section { margin-bottom: 4rem; margin-top: 4rem;}
+    h1 { font-size: 2.4rem; font-weight: normal; margin-bottom: 0.5rem; }
+    h2 { font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: #999; margin-bottom: 1.5rem; }
+    p { color: #444; margin-bottom: 1rem; }
+    hr { border: none; border-top: 1px solid #e5e5e0; margin-bottom: 4rem; }
+
+    /* Skills */
+    .skills { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .skill {
+      font-size: 13px;
+      padding: 0.3rem 0.75rem;
+      border: 1px solid #ddd;
+      color: #555;
+    }
+
+    /* Projects 
+    .project { padding: 1.5rem 0; border-bottom: 1px solid #e5e5e0; }
+    .project:first-of-type { border-top: 1px solid #e5e5e0; }
+    .project-title { font-size: 1.1rem; margin-bottom: 0.25rem; }
+    .project-desc { font-size: 14px; color: #666; margin-bottom: 0.75rem; }
+    .project-links { font-size: 13px; }
+    .project-links a { color: #1a1a1a; margin-right: 1rem; }
+    .project-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.5rem; }
+    .tag { font-size: 12px; color: #999; }
+    .tag::before { content: "#"; } */
+
+    /* Contact */
+    .contact-links { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+    .contact-links a { color: #1a1a1a; font-size: 14px; }
+
+    /* Footer */
+    footer { margin-top: 5rem; font-size: 12px; color: #bbb; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <span class="name">Christian M. Chernin</span>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#class_summary">Summary</a></li> 
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section id="hero">
+    <h1>Mixer | Musician | Developer</h1>
+    <p style="margin-top:1rem;">Building clean, thoughtful projects.<br>Los Angeles, CA 91201 </p>
+  </section>
+
+  <hr />
+
+  <!-- About -->
+  <section id="about">
+    <h2>About</h2>
+    <p>Passionate about many practices, focusing mainly on audio engineering and programming. 
+    </p>
+    <!-- <p></p> -->
+    <br />
+
+
+    <h2>Skills</h2>
+    <div class="skills">
+      <span class="skill">HTML</span>
+      <span class="skill">CSS</span>
+      <span class="skill">Pro Tools</span>
+      <span class="skill">Microsoft OS</span>
+      <span class="skill">Claude</span>
+    </div>
+  </section>
+
+ <hr />
+
+ <section id="class_summary">
+  <h2>Summary</h2>
+  <p> 
+    This page was built using light AI prompting and a surface level knowledge of both HTML and CSS,
+     which are basic but expansive programming languages. Along with JavaScript and later React, more intricate 
+     projects can be constructed, simultaneously improving critical thinking and problem solving skills.
+  </p>
+ </section>
+
+<hr /> 
+
+  <!-- Projects 
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <div class="project">
+      <p class="project-title">Project One</p>
+      <p class="project-desc">One or two sentences describing what this project does and why it matters.</p>
+      <div class="project-tags">
+        <span class="tag">React</span>
+        <span class="tag">Node.js</span>
+        <span class="tag">API</span>
+      </div>
+      <div class="project-links">
+        <a href="#">Live →</a>
+        <a href="#">GitHub →</a>
+      </div>
+    </div>
+
+    <div class="project">
+      <p class="project-title">Project Two</p>
+      <p class="project-desc">One or two sentences describing what this project does and why it matters.</p>
+      <div class="project-tags">
+        <span class="tag">Python</span>
+        <span class="tag">PostgreSQL</span>
+      </div>
+      <div class="project-links">
+        <a href="#">Live →</a>
+        <a href="#">GitHub →</a>
+      </div>
+    </div>
+
+    <div class="project">
+      <p class="project-title">Project Three</p>
+      <p class="project-desc">One or two sentences describing what this project does and why it matters.</p>
+      <div class="project-tags">
+        <span class="tag">Go</span>
+        <span class="tag">CLI</span>
+        <span class="tag">Open Source</span>
+      </div>
+      <div class="project-links">
+        <a href="#">GitHub →</a>
+      </div>
+    </div>
+  </section>
+
+  <hr />
+-->
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Message me!</p>
+    <div class="contact-links">
+      <a href="ch.chernin@gmail.com">Email →</a>
+      <a href="https://github.com/ConfrontThis">GitHub →</a>
+      <a href="https://linktr.ee/confrontt">Linktree →</a>
+    </div>
+  </section>
+
+  <footer> Christian M. Chernin </footer>
+
+</body>
+</html>
